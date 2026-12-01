@@ -1,0 +1,33 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local recordings, transcripts, models, databases and logs
+data/
+runtime/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.vscode/
+.idea/
+
+# OS and Office temporary files
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+
+# Generated archives
+*.zip
