@@ -1,0 +1,10 @@
+{
+  "Complete plan": {"segments": [{"start":0,"end":4,"text":"My router disconnects every evening."},{"start":5,"end":9,"text":"We will send a replacement router tomorrow."},{"start":10,"end":13,"text":"Yes, that works for me."}]},
+  "Missing timeframe": {"segments": [{"start":0,"end":4,"text":"We will arrange a technician visit."},{"start":5,"end":8,"text":"That sounds good."}]},
+  "Vague closing": {"segments": [{"start":0,"end":4,"text":"We will look into your issue soon."},{"start":5,"end":6,"text":"Okay."}]},
+  "Customer rejects plan": {"segments": [{"start":0,"end":4,"text":"We will schedule a visit tomorrow."},{"start":5,"end":8,"text":"That does not work for me."}]},
+  "Historical time is not a deadline": {"segments": [{"start":0,"end":4,"text":"The problem started yesterday."},{"start":5,"end":9,"text":"We will send a replacement router."},{"start":10,"end":12,"text":"Yes, please proceed."}]},
+  "Negated action": {"segments": [{"start":0,"end":5,"text":"We will not send a replacement tomorrow."},{"start":6,"end":8,"text":"Okay."}]},
+  "Acknowledgement before final plan": {"segments": [{"start":0,"end":3,"text":"That sounds good."},{"start":4,"end":8,"text":"We will arrange a visit tomorrow."}]},
+  "Plan corrected later": {"segments": [{"start":0,"end":4,"text":"We will send a router tomorrow."},{"start":5,"end":7,"text":"That works for me."},{"start":8,"end":12,"text":"Actually, we will arrange a technician visit."}]}
+}
